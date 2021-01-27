@@ -1,1 +1,2 @@
-Bienvenidos a la wiki de Colegio Geek.
+# Tabla de contenidos
+1. Boceto del diseño.
